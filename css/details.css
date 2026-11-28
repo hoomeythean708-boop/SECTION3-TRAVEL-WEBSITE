@@ -1,0 +1,761 @@
+/* ===================================
+    GENERAL WEBSITE STYLING
+=================================== */
+
+/* 1. Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Website Color Variables */
+:root {
+    --primary-blue: #102F50;
+    --secondary-blue: #1D527A;
+    --soft-aqua: #BDECEF;
+    --light-blue: #EAF4F8;
+    --white: #FFFFFF;
+    --text-dark: #263746;
+    --text-muted: #718096;
+}
+
+/* 3. Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--light-blue);
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+/* 4. Main Content */
+main {
+    min-height: 100vh;
+}
+
+/* 5. Main Headings */
+h1, h2, h3, h4, h5 {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+/* 6. Paragraphs */
+p {
+    color: var(--text-dark);
+}
+
+/* 7. Links */
+a {
+    text-decoration: none;
+}
+
+/* ===================================
+    DESTINATION CARD STYLING
+=================================== */
+
+/* Destination Cards */
+.destination-track .card {
+    background-color: var(--white);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.destination-track .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(16, 47, 80, 0.15);
+}
+
+/* Destination Images */
+.destination-track .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Card Content */
+.destination-track .card-body {
+    padding: 16px;
+}
+
+/* Destination Name */
+.destination-track .card-title {
+    color: var(--primary-blue);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+/* Country Name */
+.destination-track .text-muted {
+    color: var(--text-muted) !important;
+    font-size: 14px;
+}
+
+/* Destination Description */
+.destination-track .card-text {
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* View Details Button */
+.destination-track .btn-primary {
+    background-color: var(--primary-blue);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Hover */
+.destination-track .btn-primary:hover {
+    background-color: var(--secondary-blue);
+}
+
+/* ===================================
+    5. HERO SECTION
+=================================== */
+
+.hero-section {
+    min-height: 550px;
+    background-image:
+        linear-gradient(
+            rgba(16, 47, 80, 0.45),
+            rgba(16, 47, 80, 0.55)
+        ),
+        url("../images/Koh.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+/* Small Tagline */
+.hero-tagline {
+    color: var(--soft-aqua);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+.hero-content h1 {
+    color: var(--white);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+/* Description */
+.hero-description {
+    color: var(--white);
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+.hero-button {
+    display: inline-block;
+    background-color: var(--soft-aqua);
+    color: var(--primary-blue);
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--white);
+    color: var(--primary-blue);
+    transform: translateY(-3px);
+}
+/* ===================================
+    6. MIREDIAN WEBSITE FOOTER
+=================================== */
+
+.website-footer {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 60px 0 20px;
+}
+
+/* Footer Brand */
+.footer-brand {
+    color: var(--white);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+/* Footer Description */
+.footer-description {
+    color: #DCEAF2;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 330px;
+}
+
+/* Footer Tagline */
+.footer-tagline {
+    color: var(--soft-aqua);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+/* Footer Headings */
+.website-footer h5 {
+    color: var(--soft-aqua);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    color: #DCEAF2;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* Footer Link Hover */
+.footer-links a {
+    color: #DCEAF2;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--soft-aqua);
+    padding-left: 5px;
+}
+
+/* Footer Divider */
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.25);
+    margin: 35px 0 20px;
+}
+
+/* Copyright */
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #DCEAF2;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* ===================================
+    DESTINATION HORIZONTAL CAROUSEL
+=================================== */
+
+.destination-carousel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+.destination-track {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 12px 5px 20px;
+    scroll-snap-type: x mandatory;
+}
+
+.destination-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Desktop: 4 destinations */
+.destination-track > div {
+    flex: 0 0 calc((100% - 60px) / 4);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+/* Carousel Arrows */
+.carousel-control {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--primary-blue);
+    color: var(--white);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.carousel-control:hover {
+    background-color: var(--secondary-blue);
+}
+
+/* Destination Images */
+.destination-track .card-img-top {
+    height: 170px !important;
+    object-fit: cover;
+}
+
+/* Laptop, Tablet and iPad: 3 destinations */
+@media (max-width: 1200px) {
+    .destination-track > div {
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+}
+
+/* Phone: 2 destinations */
+@media (max-width: 576px) {
+    .destination-carousel {
+        gap: 5px;
+    }
+
+    .carousel-control {
+        flex-basis: 26px;
+        width: 26px;
+        height: 26px;
+        font-size: 13px;
+    }
+
+    .destination-track {
+        gap: 12px;
+    }
+
+    .destination-track > div {
+        flex: 0 0 calc((100% - 12px) / 2);
+    }
+
+    .destination-track .card-img-top {
+        height: 130px !important;
+    }
+}
+
+/* ===================================
+    COMPACT DESTINATION DESCRIPTIONS
+=================================== */
+
+.destination-track .card-text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 4;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+#cambodia-destination-list > div {
+    width: 50%;
+}
+/* ===================================
+    MIREDIAN SIDEBAR
+=================================== */
+
+/* Menu Button */
+#miredian-menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1003;
+    background: #DDF4F3;
+    color: #102F50;
+    border: none;
+    padding: 8px 12px;
+    font-size: 21px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+}
+
+#miredian-menu-btn:hover {
+    background: #BDECEF;
+}
+
+/* Sidebar */
+#miredian-sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    height: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: #EAF7F6;
+    color: #102F50;
+    z-index: 1002;
+    padding: 30px 20px;
+    border-right: 1px solid #D5ECEB;
+    transition: left 0.3s ease;
+}
+
+#miredian-sidebar.active {
+    left: 0;
+}
+
+/* Close Button */
+#miredian-close-btn {
+    display: block;
+    margin-left: auto;
+    background: none;
+    color: #102F50;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* MIREDIAN Logo */
+#miredian-sidebar h2 {
+    color: #102F50;
+    margin: 25px 0;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+#miredian-sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #294B68;
+    text-decoration: none;
+    padding: 13px 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    transition: 0.25s ease;
+}
+
+#miredian-sidebar nav a:hover {
+    background: #D5EFED;
+    color: #102F50;
+}
+
+/* Active Link */
+#miredian-sidebar nav a.active {
+    background: #BDECEF;
+    color: #102F50;
+    font-weight: bold;
+}
+
+/* Background Overlay */
+#miredian-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+#miredian-overlay.active {
+    opacity: 1;
+    visibility: visible;
+} 
+
+/* FAVORITE HEART BUTTON */
+
+.favorite-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #E85D75;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.favorite-btn:hover {
+    background: #FFF0F3;
+    transform: scale(1.1);
+}
+
+/* ===================================
+    SIDEBAR ICONS AND LABELS
+=================================== */
+
+#miredian-sidebar nav a {
+    min-height: 46px;
+    justify-content: flex-start;
+}
+
+.sidebar-icon {
+    min-width: 28px;
+    width: 28px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.sidebar-label {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+}
+
+/* Show labels when expanded */
+#miredian-sidebar.active .sidebar-label {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Center icons when collapsed */
+#miredian-sidebar:not(.active) nav a {
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Logo when collapsed */
+#miredian-sidebar:not(.active) h2 {
+    font-size: 0;
+}
+
+#miredian-sidebar:not(.active) h2::after {
+    content: "M";
+    font-size: 23px;
+    color: #102F50;
+}
+/* MIREDIAN SIDEBAR LOGO */
+.sidebar-logo {
+    display: block;
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto 30px;
+}
+/* MIREDIAN TOP-RIGHT LOGO */
+.top-right-logo {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    z-index: 1000;
+    width: 150px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-right-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* ===================================
+    MIREDIAN DASHBOARD WELCOME
+=================================== */
+
+.dashboard-welcome {
+    background: linear-gradient(135deg, #102F50, #1D527A);
+    padding: 55px 45px;
+    border-radius: 22px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(16, 47, 80, 0.12);
+}
+
+.welcome-content {
+    max-width: 700px;
+}
+
+.welcome-label {
+    color: #BDECEF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.welcome-content h1 {
+    color: white;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.welcome-content p:last-child {
+    color: #E0EDF5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Dashboard Search */
+
+.dashboard-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    max-width: 600px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-top: 28px;
+}
+
+.dashboard-search span {
+    font-size: 20px;
+}
+
+.dashboard-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #102F50;
+    font-size: 14px;
+    background: transparent;
+}
+
+.dashboard-search input::placeholder {
+    color: #8293A3;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+    .dashboard-welcome {
+        padding: 35px 22px;
+    }
+
+    .dashboard-search {
+        padding: 13px 15px;
+    }
+}
+
+/* ===================================
+    DASHBOARD FEATURED DESTINATIONS
+=================================== */
+
+#dashboard-featured-list .destination-slide {
+    width: 100%;
+}
+
+#dashboard-featured-list .card {
+    background-color: var(--white);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#dashboard-featured-list .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(16, 47, 80, 0.15);
+}
+
+#dashboard-featured-list .card-img-top {
+    height: 220px;
+    object-fit: cover;
+
+}
+/* Dashboard Grid Layout */
+#dashboard-featured-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-left: 0;
+    margin-right: 0;
+    --bs-gutter-x: 0;
+}
+
+/* Tablet */
+    @media (max-width: 991px) {
+        #dashboard-featured-list {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+}
+
+/* Mobile */
+    @media (max-width: 575px) {
+        #dashboard-featured-list {
+            grid-template-columns: 1fr;
+        }
+}
+
+/* ===================================
+    MIREDIAN DASHBOARD STATISTICS
+=================================== */
+
+.dashboard-stat-card {
+    padding: 25px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(16, 47, 80, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 47, 80, 0.12);
+}
+
+.stat-icon {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.active-icon {
+    font-weight: 900;
+}
+
+.dashboard-stat-card h6 {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dashboard-stat-card h3 {
+    color: #102F50;
+    font-weight: 750;
+    margin-bottom: 8px;
+}
+
+.dashboard-stat-card p {
+    color: #8493A3;
+    font-size: 13px;
+    margin-bottom: 0;
+}
