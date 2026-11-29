@@ -13,7 +13,7 @@ const africaDestinations = [
     // ===================================
 
     {
-        name: "Pyramids f Giza",
+        name: "Pyramids Of Giza",
         country: "Egypt",
         category: "Ancient History & Cultural Tourism",
         image: "images/Pyramids of Giza.jpg",
@@ -1209,7 +1209,7 @@ const africaDestinations = [
         name: "Cape Of Good Hope",
         country: "South Africa",
         category: "Coastal Nature & Adventure Tourism",
-        image: "images/Cape of Good Hope.jpg",
+        image: "images/Cape Of Good Hope.jpg",
         budget: 140,
         featured: false,
 

@@ -16,7 +16,7 @@ const southAmericaDestinations = [
         name: "Christ the Redeemer",
         country: "Brazil",
         category: "Landmark",
-        image: "images/Christ the Redeemer.jpg",
+        image: "../images/Christ the Redeemer.jpg",
         budget: 150,
         featured: true,
 
@@ -152,7 +152,7 @@ const southAmericaDestinations = [
         name: "Iguazu Falls",
         country: "Brazil",
         category: "Nature",
-        image: "images/Iguazu Falls.jpg",
+        image: "../images/Iguazu Falls.jpg",
         budget: 140,
         featured: false,
 
@@ -289,7 +289,7 @@ const southAmericaDestinations = [
         name: "Amazon Rainforest",
         country: "Brazil",
         category: "Nature",
-        image: "images/Amazon Rainforest.jpg",
+        image: "../images/Amazon Rainforest.jpg",
         budget: 180,
         featured: false,
 
@@ -426,7 +426,7 @@ const southAmericaDestinations = [
         name: "Sugarloaf Mountain",
         country: "Brazil",
         category: "Nature",
-        image: "images/Sugarloaf Mountain.jpg",
+        image: "../images/Sugarloaf Mountain.jpg",
         budget: 140,
         featured: false,
 
@@ -563,7 +563,7 @@ const southAmericaDestinations = [
         name: "Copacabana Beach",
         country: "Brazil",
         category: "Beach",
-        image: "images/Copacabana Beach.jpg",
+        image: "../images/Copacabana Beach.jpg",
         budget: 135,
         featured: false,
 

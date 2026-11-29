@@ -37,9 +37,12 @@ function createDestinationCard(destination) {
     card.innerHTML =
         '<div class="card h-100 shadow-sm">' +
 
-            '<img src="' + destination.image +
-            '" class="card-img-top" alt="' +
-            destination.name +
+            '<img src="' +
+                (window.location.pathname.includes("international-pages")
+                    ? destination.image
+                    : destination.image.replace("../images/", "images/")) +
+                            '" class="card-img-top" alt="' +
+                            destination.name +
             '" style="height: 220px; object-fit: cover;">' +
 
             '<div class="card-body d-flex flex-column">' +

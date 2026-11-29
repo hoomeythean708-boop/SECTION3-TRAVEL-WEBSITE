@@ -15,7 +15,7 @@ const oceaniaDestinations = [
         name: "Sydney Opera House",
         country: "Australia",
         category: "Landmark",
-        image: "images/Sydney Opera House.jpg",
+        image: "../images/Sydney Opera House.jpg",
         budget: 180,
         featured: true,
 
@@ -151,7 +151,7 @@ const oceaniaDestinations = [
         name: "Great Barrier Reef",
         country: "Australia",
         category: "Nature",
-        image: "images/Great Barrier Reef.jpg",
+        image: "../images/Great Barrier Reef.jpg",
         budget: 220,
         featured: false,
 
@@ -287,7 +287,7 @@ const oceaniaDestinations = [
         name: "Uluru",
         country: "Australia",
         category: "Nature",
-        image: "images/Uluru.jpg",
+        image: "../images/Uluru.jpg",
         budget: 200,
         featured: false,
 
@@ -423,7 +423,7 @@ const oceaniaDestinations = [
         name: "Great Ocean Road",
         country: "Australia",
         category: "Scenic Route",
-        image: "images/Great Ocean Road.jpg",
+        image: "../images/Great Ocean Road.jpg",
         budget: 190,
         featured: false,
 
@@ -559,7 +559,7 @@ const oceaniaDestinations = [
         name: "Bondi Beach",
         country: "Australia",
         category: "Beach",
-        image: "images/Bondi Beach.jpg",
+        image: "../images/Bondi Beach.jpg",
         budget: 170,
         featured: false,
 

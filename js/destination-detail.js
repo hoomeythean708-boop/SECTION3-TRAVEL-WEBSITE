@@ -28,7 +28,7 @@ function displayDestinationDetails() {
 
     // Destination image
     document.getElementById("destination-image").src =
-        destination.image;
+    destination.image.replace("../images/", "images/");
 
     document.getElementById("destination-image").alt =
         destination.name;

@@ -17,7 +17,7 @@ const northAmericaDestinations = [
         name: "Grand Canyon",
         country: "United States",
         category: "Nature",
-        image: "images/Grand Canyon.jpg",
+        image: "../images/Grand Canyon.jpg",
         budget: 100,
         featured: true,
 
@@ -153,7 +153,7 @@ const northAmericaDestinations = [
         name: "Statue of Liberty",
         country: "United States",
         category: "Landmark",
-        image: "images/Statue of Liberty.jpg",
+        image: "../images/Statue of Liberty.jpg",
         budget: 120,
         featured: false,
 
@@ -289,7 +289,7 @@ const northAmericaDestinations = [
         name: "Yellowstone National Park",
         country: "United States",
         category: "Nature",
-        image: "images/Yellowstone National Park.jpg",
+        image: "../images/Yellowstone National Park.jpg",
         budget: 130,
         featured: false,
 
@@ -425,7 +425,7 @@ const northAmericaDestinations = [
     name: "Niagara Falls",
     country: "United States",
     category: "Nature",
-    image: "images/Niagara Falls.jpg",
+    image: "../images/Niagara Falls.jpg",
     budget: 120,
     featured: false,
 
@@ -561,7 +561,7 @@ const northAmericaDestinations = [
         name: "Golden Gate Bridge",
         country: "United States",
         category: "Landmark",
-        image: "images/Golden Gate Bridge.jpg",
+        image: "../images/Golden Gate Bridge.jpg",
         budget: 130,
         featured: false,
 
