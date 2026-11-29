@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Issue | Plan With Us</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/details.css">
+
+    <style>
+        .report-container {
+            max-width: 750px;
+            margin: 70px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(16, 47, 80, 0.08);
+        }
+
+        .report-container h1 {
+            font-weight: 750;
+            margin-bottom: 10px;
+        }
+
+        .report-container .form-label {
+            font-weight: 600;
+            color: #102F50;
+        }
+
+        .report-container .form-control,
+        .report-container .form-select {
+            padding: 12px;
+            border-radius: 9px;
+        }
+
+        .report-btn {
+            background: #102F50;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 9px;
+            font-weight: 600;
+        }
+
+        .report-btn:hover {
+            background: #1D527A;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="report-container">
+
+            <h1>Report an Issue</h1>
+            <p class="text-muted mb-4">
+                Let us know if you experience any problems while using our website.
+            </p>
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Your Name</label>
+                    <input type="text" class="form-control"
+                        placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-control"
+                            placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Issue Category</label>
+                    <select class="form-select">
+                        <option selected disabled>Select an issue</option>
+                        <option>Website Bug</option>
+                        <option>Navigation Problem</option>
+                        <option>Destination Information</option>
+                        <option>Login or Account Problem</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Describe Your Issue</label>
+                    <textarea class="form-control" rows="5"
+                                placeholder="Tell us more about the problem..."></textarea>
+                </div>
+
+                <button type="button" class="report-btn"
+                    onclick="alert('Thank you! Your report has been received.')">
+                    Submit Report
+                    </button>
+                
+
+                <a href="index.html" class="btn btn-outline-secondary ms-2">
+                    Back to Dashboard
+                </a>
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
+</html>

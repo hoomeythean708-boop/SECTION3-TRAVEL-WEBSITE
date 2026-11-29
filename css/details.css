@@ -759,3 +759,95 @@ a {
     font-size: 13px;
     margin-bottom: 0;
 }
+
+/* HORIZONTAL TRAVEL SEARCH BOX */
+.travel-search-bar {
+    display: grid;
+    grid-template-columns: 1.3fr 1.7fr 1.5fr auto;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 10px;
+    gap: 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.search-item {
+    padding: 8px 14px;
+    border-right: 1px solid #dddddd;
+    min-width: 0;
+}
+
+.search-item label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.search-item input,
+.search-item select {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.date-inputs,
+.traveler-inputs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.date-inputs input,
+.traveler-inputs select {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-button-item {
+    padding: 8px;
+}
+
+.search-button-item button {
+    background: #2864dc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.search-button-item button:hover {
+    background: #174eb8;
+}
+
+@media (max-width: 767px) {
+    .travel-search-bar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-item {
+        border-right: none;
+        border-bottom: 1px solid #dddddd;
+    }
+
+    .search-button-item button {
+        width: 100%;
+    }
+}
+
+.destination-section {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.destination-section h2 {
+    margin-left: 40px;
+}

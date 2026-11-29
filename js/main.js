@@ -307,3 +307,61 @@ document.querySelectorAll(".carousel-control").forEach(function(button) {
     });
 
 });
+
+// ===================================
+// TRAVEL DESTINATION SEARCH
+// ===================================
+
+document.getElementById("travel-search-btn").addEventListener("click", function () {
+
+    const keyword = document.getElementById("search-destination").value.trim().toLowerCase();
+
+    const allLists = [
+        "popular-destination-list",
+        "cambodia-destination-list",
+        "southeast-asia-destination-list",
+        "east-asia-destination-list",
+        "south-west-asia-destination-list",
+        "europe-destination-list",
+        "africa-destination-list",
+        "north-america-destination-list",
+        "south-america-destination-list",
+        "oceania-destination-list"
+    ];
+
+    if (!keyword) {
+        alert("Please enter a destination!");
+        return;
+    }
+
+    let found = false;
+
+    allLists.forEach(function (listId) {
+
+        const list = document.getElementById(listId);
+        if (!list) return;
+
+        list.querySelectorAll(".destination-slide").forEach(function (card) {
+
+            const title = card.querySelector("h3, h4, h5");
+
+            const matches = title &&
+                title.textContent.toLowerCase().includes(keyword);
+
+            card.style.display = matches ? "" : "none";
+
+            if (matches) found = true;
+
+        });
+
+    });
+
+    if (!found) {
+        alert("No matching destinations found. Try another destination!");
+    }
+
+    document.getElementById("popular").scrollIntoView({
+        behavior: "smooth"
+    });
+
+});

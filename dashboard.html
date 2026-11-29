@@ -26,42 +26,23 @@
         </button>
 
         <h2>MIREDIAN</h2>
-            <nav>
-                <a href="index.html" title="Home">
-                    <span class="sidebar-icon">⌕</span>
-                    <span class="sidebar-label">Home</span>
-                </a>
-                <a href="dashboard.html" title="Dashboard">
-                    <span class="sidebar-icon">⌂</span>
-                    <span class="sidebar-label">Dashboard</span>
-                </a>
+                <nav>
+        <a href="dashboard.html" title="Dashboard">
+            <span class="sidebar-icon">⌂</span>
+            <span class="sidebar-label">Dashboard</span>
+        </a>
 
-                <a href="favorites.html" title="Favorites">
-                    <span class="sidebar-icon">♥</span>
-                    <span class="sidebar-label">Favorites</span>
-                </a>
-                <a href="#" title="Add Destination">
-                    <span class="sidebar-icon">＋</span>
-                    <span class="sidebar-label">Add Destination</span>
-                </a>
-
-                <a href="#" title="Edit Destination">
-                    <span class="sidebar-icon">✎</span>
-                    <span class="sidebar-label">Edit Destination</span>
-                </a>
-
-                <a href="#" title="Report an Issue">
-                    <span class="sidebar-icon">!</span>
-                    <span class="sidebar-label">Report an Issue</span>
-                </a>
-
-                <a href="#" title="Settings">
-                    <span class="sidebar-icon">⚙</span>
-                    <span class="sidebar-label">Settings</span>
-                </a>
-            </nav>
-        </aside>
-
+        <a href="favorites.html" title="Favorites">
+            <span class="sidebar-icon">♡</span>
+            <span class="sidebar-label">Favorites</span>
+        </a>
+        
+        <a href="report-issue.html">
+            <span class="sidebar-icon">!</span>
+            <span class="sidebar-label">Report an Issue</span>
+        </a>
+    </nav>
+</aside>
         <div id="miredian-overlay"></div>
 
     <main class="container py-5 dashboard-page">
@@ -206,190 +187,20 @@
 
 <div class="row g-4 mb-5">
     <div class="col-lg-6">
-<!-- MY SCHEDULE -->
-<section class="mb-5">
+        
+<!-- DASHBOARD INTRODUCTION -->
+<section class="card shadow-sm p-4 border-0 mb-5">
+    <h2 class="fw-bold mb-3">Explore the World</h2>
 
-    <h2 class="mb-4 fw-bold">My Schedule</h2>
+    <p class="text-muted mb-4">
+        Discover beautiful destinations, explore different cultures,
+        and plan your next adventure with Plan with Us.
+    </p>
 
-    <div class="card shadow-sm border-0 p-4">
-
-        <div class="d-flex justify-content-between align-items-center mb-3">
-            <div>
-                <h5 class="fw-bold mb-1">Travel Planner</h5>
-                <p class="text-muted mb-0">
-                    Organize your upcoming trips and activities.
-                </p>
-            </div>
-
-            <i class="bi bi-calendar-event fs-2 text-primary"></i>
-        </div>
-
-        <!-- TRAVEL CALENDAR -->
-<div class="mt-4">
-
-    <h6 class="fw-bold mb-3">Plan Your Activities</h6>
-
-    <div class="row g-3">
-
-        <div class="col-md-5">
-            <label for="schedule-date" class="form-label">
-                Select Date
-            </label>
-            <input
-                type="date"
-                id="schedule-date"
-                class="form-control"
-                required
-            >
-        </div>
-
-        <div class="col-md-7">
-            <label for="schedule-activity" class="form-label">
-                Activity or Trip
-            </label>
-            <input
-                type="text"
-                id="schedule-activity"
-                class="form-control"
-                placeholder="e.g. Visit Angkor Wat"
-            >
-        </div>
-
-    </div>
-
-    <button
-        type="button"
-        id="add-schedule-btn"
-        class="btn btn-primary mt-3"
-    >
-        + Add to Schedule
-    </button>
-
-    <hr class="my-4">
-
-    <h6 class="fw-bold mb-3">My Planned Activities</h6>
-
-    <div id="schedule-list">
-        <p class="text-muted mb-0">
-            No scheduled activities yet.
-        </p>
-    </div>
-
-</div>
-
-    <div class="col-lg-6">
-
-<!-- UPCOMING EVENTS -->
-<section class="mb-5">
-
-    <h2 class="mb-4 fw-bold">Upcoming Events</h2>
-
-    <div class="card shadow-sm border-0 p-4">
-
-        <div class="d-flex justify-content-between align-items-center mb-3">
-            <div>
-                <h5 class="fw-bold mb-1">Your Upcoming Activities</h5>
-                <p class="text-muted mb-0">
-                    Keep track of your planned adventures.
-                </p>
-            </div>
-
-            <i class="bi bi-calendar-check fs-2 text-primary"></i>
-        </div>
-
-        <div class="text-center py-4">
-            <i class="bi bi-calendar2-week fs-1 text-muted"></i>
-
-            <h6 class="fw-bold mt-3">No upcoming events</h6>
-
-            <p class="text-muted mb-0">
-                Your scheduled events will appear here.
-            </p>
-        </div>
-
-    </div>
-
+    <a href="index.html" class="btn btn-primary">
+        Start Exploring
+    </a>
 </section>
-    </div>
-</div>
-
-<!-- TRIP OVERVIEW -->
-<section class="mb-5">
-
-    <h2 class="mb-4 fw-bold">Trip Overview</h2>
-
-    <div class="row g-3">
-
-        <div class="col-md-4">
-            <div class="card shadow-sm border-0 p-3 h-100">
-                <i class="bi bi-suitcase-lg fs-2 text-primary mb-3"></i>
-                <h6 class="text-muted">Planned Trips</h6>
-                <h3 class="fw-bold mb-0">0</h3>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow-sm border-0 p-3 h-100">
-                <i class="bi bi-globe-americas fs-2 text-primary mb-3"></i>
-                <h6 class="text-muted">Destinations to Visit</h6>
-                <h3 class="fw-bold mb-0">0</h3>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow-sm border-0 p-3 h-100">
-                <i class="bi bi-calendar-check fs-2 text-primary mb-3"></i>
-                <h6 class="text-muted">Upcoming Activities</h6>
-                <h3 class="fw-bold mb-0">0</h3>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- RECENT ACTIVITIES -->
-<section class="mb-5">
-
-    <h2 class="mb-4 fw-bold">Recent Activities</h2>
-
-    <div class="card shadow-sm border-0 p-4">
-
-        <div class="d-flex justify-content-between align-items-center mb-3">
-            <div>
-                <h5 class="fw-bold mb-1">Your Recent Activity</h5>
-                <p class="text-muted mb-0">
-                    Keep track of your latest actions on MIREDIAN.
-                </p>
-            </div>
-
-            <i class="bi bi-clock-history fs-2 text-primary"></i>
-        </div>
-
-        <div class="text-center py-4">
-            <i class="bi bi-activity fs-1 text-muted"></i>
-
-            <h6 class="fw-bold mt-3">No recent activities yet</h6>
-
-            <p class="text-muted mb-0">
-                Your recent activities will appear here.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-    <!-- Dashboard Introduction -->
-        <section class="card shadow-sm p-4 border-0">
-            <h2 class="fw-bold mb-3">Explore the World</h2>
-            <p class="text-muted mb-0">
-                Discover beautiful destinations, explore different cultures, and plan your next adventure with MIREDIAN.
-            </p>
-        </section>
-
-    </main>
-
     <!-- Cambodia Destinations -->
         <script src="js/destinations.js"></script>
 
