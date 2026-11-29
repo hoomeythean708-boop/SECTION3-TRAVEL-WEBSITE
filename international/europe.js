@@ -1239,7 +1239,7 @@ const europeDestinations = [
     // ===================================
 
     {
-        name: "Leaning Tower of Pisa",
+        name: "Leaning Tower Of Pisa",
         country: "Italy",
         category: "Historic Architecture & Cultural Heritage",
         image: "images/Leaning Tower of Pisa.jpg",

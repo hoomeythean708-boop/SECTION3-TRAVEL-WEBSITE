@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Oceania | Plan With Us</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/details.css">
+</head>
+
+<body>
+    <main class="container py-5">
+
+        <div class="text-center mb-5">
+            <p>DISCOVER OCEANIA</p>
+            <h1>Explore Oceania</h1>
+            <p>Discover beautiful islands, stunning beaches, and incredible natural wonders.</p>
+        </div>
+
+        <div id="oceania-destination-list" class="row g-4"></div>
+
+    </main>
+
+    <script src="international/oceania.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        displayDestinations(
+            oceaniaDestinations,
+            "oceania-destination-list"
+        );
+    </script>
+</body>
+</html>
