@@ -16,7 +16,7 @@ const eastAsiaDestinations = [
         name: "Great Wall of China",
         country: "China",
         category: "Historical & Cultural",
-        image: "images/Great Wall of China.jpg",
+        image: "images/Great Wall Of China.jpg",
         budget: 80,
         featured: true,
 

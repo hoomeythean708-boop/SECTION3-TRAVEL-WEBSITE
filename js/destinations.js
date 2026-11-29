@@ -7,7 +7,7 @@ const destinations = [
         name: "Angkor Wat",
         country: "Cambodia",
         category: "Historical",
-        image: "images/Angkor Wat Temple.jpg",
+        image: "images/Angkor Wat temple.jpg",
         budget: 65,
         featured:true,
 
