@@ -17,7 +17,7 @@ const southWestAsiaDestinations = [
         name: "Burj Khalifa",
         country: "United Arab Emirates",
         category: "Architecture & Modern Landmark",
-        image: "../images/pyramids-of-giza.jpg",
+        image: "../images/burj-khalifa.jpg",
         budget: 120,
         featured: true,
 
