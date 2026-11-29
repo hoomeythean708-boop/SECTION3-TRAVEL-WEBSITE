@@ -16,7 +16,7 @@ const africaDestinations = [
         name: "Pyramids Of Giza",
         country: "Egypt",
         category: "Ancient History & Cultural Tourism",
-        image: "--/images/Pyramids of Giza.jpg",
+        image: "../images/Pyramids of Giza.jpg",
         budget: 100,
         featured: true,
 
